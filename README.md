@@ -54,7 +54,7 @@ The main objective of STRIDE is to create a modern sportswear website with an at
 
 ## 👨‍💻 Developer
 
-**Roshan Malviya**
+**prachi jaiswal**
 
 Full Stack Developer | Web Development Enthusiast
 
